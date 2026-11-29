@@ -184,7 +184,7 @@ def get_searchset(request):
     title_query = request.GET.get("title")
     type_query = request.GET.get("type")
 
-    query_list = SCLibraryModels.Item.objects.all().order_by('title')
+    query_list = SCLibraryModels.Item.objects.all().filter(is_visible=True).order_by('title')
 
     if library_query and library_query != '0':
         if not library_query.isdigit(): return query_list.none()

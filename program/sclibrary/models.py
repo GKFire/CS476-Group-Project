@@ -353,7 +353,7 @@ class Music(Item):
         return self.get_format_display() + " - " + self.library.name + " - " + self.title
 
     def get_icon_name(self) -> str:
-        return "library-music"
+        return "library_music"
 
 
 class BookManager(models.Manager):
